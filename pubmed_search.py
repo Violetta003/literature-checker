@@ -112,7 +112,7 @@ class PubMedClient:
         if doi:
             query = '"' + doi.replace('"', ' ').strip() + '"[AID]'
         else:
-            query = '"' + title.replace('"', ' ').strip() + '"[Title:~0]' 
+            query = '"' + title.replace('"', ' ').strip() + '"[Title:~0]'
         self.evidence = []
         result = {"software_version": VERSION,
                   "started_at_utc": datetime.now(timezone.utc).isoformat(),
